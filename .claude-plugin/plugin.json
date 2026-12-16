@@ -1,6 +1,6 @@
 {
   "name": "skill-git-cleanup-main",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Skill that cleans the local git repository down to an up-to-date main: every branch, worktree, stash and tag not in main is first saved as a remote branch, with your approval, then removed locally.",
   "author": {
     "name": "lukeware-hub"
