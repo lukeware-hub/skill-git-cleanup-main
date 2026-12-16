@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 - 2026-12-16
+
+**Changed**
+- Fewer model round trips (each re-reads the full context): inventory and push check in one Bash call; all questions, tag fetch and backup merge included, in one `AskUserQuestion` call; backup and cleanup in one Bash call. Target: 3 tool calls instead of 6.
+
 ## 1.2.0 - 2026-12-16
 
 **Changed**
