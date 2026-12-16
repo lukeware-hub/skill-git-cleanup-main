@@ -209,7 +209,7 @@ bash skills/git-cleanup-main/scripts/inventory.sh /tmp/git-cleanup-sandbox/work
 claude plugin validate .
 ```
 
-Then open Claude Code in `/tmp/git-cleanup-sandbox/work` and ask it to clean the repository.
+Then open Claude Code in `/tmp/git-cleanup-sandbox/work` and run `/git-cleanup-main`.
 
 ## License
 

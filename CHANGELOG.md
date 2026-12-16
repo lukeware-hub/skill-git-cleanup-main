@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 - 2026-12-16
+
+**Changed**
+- Token cost cut: the skill loads only via `/git-cleanup-main` (`disable-model-invocation: true`); it is never auto-loaded or listed in a session.
+- New `backup.sh` (push + `ls-remote` confirmation) and `cleanup.sh` (safe local cleanup + compact report) do the git work in one call each.
+- `SKILL.md` cut from ~11.7 KB to ~3 KB; all decisions asked in one `AskUserQuestion` call; the join step is offered only with 2+ backups.
+
 ## 1.1.0 - 2026-12-04
 
 **Changed**
